@@ -15,7 +15,12 @@
 │   ├── edutrack_interactions.csv       # Raw: 2,044 course interactions (100% FK match)
 │   ├── da_edtech_enrollments.csv       # Raw: 500 separate 2023–2024 cohort rows (ST-xxxxx)
 │   ├── cleaned_dataset.csv             # Day 4: Cleaned & merged students + interactions (2,044 x 24)
-│   └── enrollments_cleaned.csv         # Day 4: Deduplicated & cleaned separate cohort (497 x 12)
+│   ├── enrollments_cleaned.csv         # Day 4: Deduplicated & cleaned separate cohort (497 x 12)
+│   └── edutrack.db                     # Local SQLite database built from EduTrack CSVs
+├── sql/
+│   └── week1_edutrack_sql_practice.sql # Week 1 SQL queries (SELECT/WHERE, JOIN, GROUP BY/HAVING, CTEs)
+├── records/
+│   └── portal_records_and_progress.md  # Verified Cynaris portal milestones, logs, timings & checklist
 ├── notebooks/
 │   ├── visualisations.ipynb            # Week 2 Day 1: 5 core chart types + PNG exports
 │   ├── advanced_pandas.ipynb           # Week 2 Day 2: merge (all joins), pivot_table, melt, chaining
