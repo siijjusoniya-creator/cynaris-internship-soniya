@@ -1,0 +1,15 @@
+Week 2 Milestone — Technical Approach, Tools & Risk Register (EduTrack Schools Network)
+
+1. Delivery Approach & Tool Stack (All 4 Acceptance Criteria):
+- C1 (At-risk flag >=80% accuracy vs manual, W3–W4): Feature engineering from joined students+interactions including MNAR missingness flags (quiz_missing, rating_missing); rule-based baseline then Logistic Regression / Decision Tree with strict leakage checks (exclude completed/certificate_earned/post-hoc rating).
+- C2 (School comparison dashboard, W5–W6): SQLite aggregated views + Looker Studio/Plotly dashboard (KPI strip, rankings, course friction scatter, monthly trend) validated against Pandas ground truth.
+- C3 (Auto-generated term-end PDF report, W7–W8): Reusable Python script rendering Matplotlib/Seaborn visuals into an HTML/CSS template exported to A4 PDF dynamically via headless Chromium.
+- C4 (Filters by school, grade, subject, W9–W10): Star-schema dimensions (swappable proxy mapping city/profile/course_id until official lookup tables arrive) wired across dashboard & PDF CLI filters.
+
+2. Addressing Week 1 Review Feedback — Provenance & Cleaning Plan:
+Added reliability scoring across all 3 CSVs and concrete handling rules for MNAR nulls (binary flags instead of blind mean imputation), 35 hours_spent IQR outliers (retain + flag + W4 sensitivity test), redundant certificate_earned column, and quarantine/deduplication of the unlinked da_edtech_enrollments.csv cohort (3 duplicate student+course pairs).
+
+3. Risk Register & Open Questions:
+Documented 6 prioritized risks (missing lookup tables, missing manual labels, target leakage, unlinked file, tooling, MNAR bias) with mitigations, plus 5 mentor confirmation questions ahead of Week 3 build.
+
+Attached: Week2_EduTrack_Approach_and_Risks.pdf

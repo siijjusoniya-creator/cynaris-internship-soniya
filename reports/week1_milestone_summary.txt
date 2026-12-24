@@ -1,0 +1,15 @@
+Week 1 Milestone Completed — Stakeholder Brief, Data Inventory & 12-Week Roadmap (EduTrack Schools Network)
+
+1. Brief Restated & Analytical Questions:
+Restated EduTrack's goal of building a centralized academic performance analytics platform across 15 schools (~500 staff) to track student progress, flag at-risk students (>=80% accuracy vs. manual), compare school/cohort performance, and auto-generate term-end PDF reports. Defined 5 analytical questions covering at-risk thresholds, course friction, city/track comparisons, delivery-mode/scholarship benchmarks, and automated PDF reporting.
+
+2. Data Pack Inventory & Quality Audit (3 CSVs, 3,044 rows total):
+- edutrack_students.csv (500 rows x 6 cols, 0 nulls, unique STU-0001..0500, 10 cities, 5 profile tracks).
+- edutrack_interactions.csv (2,044 rows x 12 cols, 100% FK match to students, 15 course_ids, 57.4% completed; MNAR missingness: 234 null quiz_scores [11.5%] and 442 null ratings [21.6%] all occur when completed='No'; certificate_earned duplicates completed; 35 IQR outliers in hours_spent > 51.1h).
+- da_edtech_enrollments.csv (500 rows x 10 cols, ST-xxxxx IDs with 0 overlap to STU-xxxx — separate 2023–2024 cohort; 130 null score_pct [26.0%], 107 null employment_outcome [21.4%], 3 duplicate (student_id, course) pairs).
+- Key schema gaps flagged: missing school/grade/subject lookup tables (proxies: city/profile/course_id) and manual at-risk labels.
+
+3. Acceptance Criteria Mapped to Weeks 1–12:
+W1–W2 discovery & approach -> W3–W4 Criterion 1 (At-risk flag >=80%) -> W5–W6 Criterion 2 (School comparison dashboard) -> W7–W8 Criterion 3 (Auto-generated term-end PDF report) -> W9–W10 Criterion 4 (Filters: school, grade, subject) -> W11 integration & criteria-to-evidence QA -> W12 final dashboard, strategic brief & presentation.
+
+Attached: Week1_EduTrack_Milestone_Report.pdf (includes full column dictionary, completeness chart, baseline course chart, and roadmap).
