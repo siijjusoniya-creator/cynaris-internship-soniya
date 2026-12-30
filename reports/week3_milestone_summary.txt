@@ -1,0 +1,19 @@
+Week 3 Milestone — Repeatable Data Pipeline, Baseline Metrics & At-Risk Flag v0 (EduTrack Schools Network)
+
+1. Repeatable ETL Pipeline & Version Control:
+- Built src/edutrack_pipeline.py (single-command Extract -> Transform -> 14 Automated QA Checks -> SQLite Warehouse Load -> Baseline Export).
+- Loaded data/edutrack_warehouse.db: dim_students (500 rows), fact_interactions (2,044 rows with MNAR flags, course-median quiz imputation, IQR-capped hours <= 51.09h), and ref_enrollments_cohort (497 deduplicated rows, quarantined separately due to ST-xxxxx ID mismatch).
+- Created reusable SQL views: vw_school_city_baseline, vw_course_baseline, vw_student_baseline_risk.
+- Quality verification: 14/14 automated assertions PASS (PK/FK integrity, regex, ranges, zero leakage, dedup). Scripts version-controlled in GitHub.
+
+2. Baseline Metrics Captured (Network & Segments):
+- Completion rate: 57.4% (avg progress 78.0%), observed quiz mean: 62.9, avg hours: 20.44h raw -> 20.36h capped (35 IQR outliers flagged), avg rating: 4.07/5.
+- MNAR missingness documented: 11.4% quiz_score and 21.6% rating missing (100% in incomplete rows).
+
+3. At-Risk Student Flag v0 Plan, Starting Point & Acceptance Checks:
+- Strict zero-leakage scoring rubric (excludes completed, certificate_earned, and post-hoc rating) using completion_pct, quiz_score/missing flag, capped hours, and duration_days.
+- Starting point flagged 672 interactions (32.9%) and 162/500 students (32.4%) in w3_student_risk_roster_v0.csv.
+- Disclosed proxy validation vs. completed=='No' (manual educator labels pending in W4): Accuracy=89.5%, Precision=98.8%, Recall=76.2%, F1=86.1%.
+- Defined 7 testable verification checks (CK-1 to CK-7) with pass thresholds and W3->W4 timeline (addressing Week 2 feedback on validation metrics & timeline granularity).
+
+Attached: Week3_EduTrack_Pipeline_and_Baseline.pdf | Repo: https://github.com/siijjusoniya-creator/cynaris-internship-soniya

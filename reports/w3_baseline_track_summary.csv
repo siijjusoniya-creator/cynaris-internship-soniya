@@ -1,0 +1,6 @@
+track_grade_proxy,enrollments_cnt,completion_rate_pct,avg_quiz_score_obs,avg_hours_capped,at_risk_flag_pct
+AI/ML Enthusiast,395,51.6,62.5,19.5,40.0
+Data Analyst Track,480,56.0,62.2,19.5,34.4
+Career Switcher,408,57.4,63.1,20.8,31.4
+Full Stack + ML,394,59.9,62.3,21.1,29.2
+Analytics Track,367,62.7,64.7,21.1,28.9

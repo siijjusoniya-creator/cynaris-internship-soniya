@@ -1,0 +1,501 @@
+student_id,school_city_proxy,track_grade_proxy,courses_enrolled,avg_completion_pct,avg_quiz_score_imp,missing_quiz_cnt,avg_hours_capped,avg_risk_score,any_course_at_risk,student_at_risk_flag_v0
+STU-0001,Kolkata,Analytics Track,3,100.0,76.0,0,33.0,3.3,0,0
+STU-0002,Mumbai,Career Switcher,4,86.5,73.8,0,26.2,13.8,1,0
+STU-0003,Mumbai,Data Analyst Track,3,47.7,39.0,1,8.2,65.0,1,1
+STU-0004,Kolkata,Full Stack + ML,4,80.5,61.8,1,21.8,26.3,1,0
+STU-0005,Ahmedabad,Career Switcher,5,83.4,52.6,0,22.5,23.0,1,0
+STU-0006,Jaipur,Analytics Track,4,96.3,74.3,0,18.6,7.5,0,0
+STU-0007,Kolkata,Full Stack + ML,2,100.0,61.5,0,30.3,5.0,0,0
+STU-0008,Ahmedabad,Data Analyst Track,3,74.3,60.7,1,18.0,41.7,1,1
+STU-0009,Delhi,Career Switcher,3,100.0,67.3,0,22.6,8.3,0,0
+STU-0010,Hyderabad,Career Switcher,2,100.0,63.5,0,19.7,5.0,0,0
+STU-0011,Kolkata,Full Stack + ML,2,81.5,60.5,0,23.0,30.0,1,0
+STU-0012,Kochi,Full Stack + ML,6,76.2,71.8,1,23.2,29.2,1,0
+STU-0013,Chennai,Analytics Track,4,73.8,54.8,1,26.4,32.5,1,0
+STU-0014,Hyderabad,Career Switcher,4,71.3,56.5,0,18.9,28.8,1,0
+STU-0015,Chennai,Career Switcher,5,96.2,60.2,0,29.6,12.0,0,0
+STU-0016,Delhi,AI/ML Enthusiast,6,76.5,59.8,0,19.7,27.5,1,0
+STU-0017,Mumbai,Data Analyst Track,6,86.2,72.2,0,18.9,24.2,1,0
+STU-0018,Mumbai,Career Switcher,3,63.7,70.0,1,22.4,28.3,1,1
+STU-0019,Bengaluru,Data Analyst Track,2,74.5,52.5,0,15.2,32.5,1,0
+STU-0020,Mumbai,AI/ML Enthusiast,5,56.6,46.6,1,10.4,54.0,1,1
+STU-0021,Hyderabad,Analytics Track,5,88.0,70.4,0,17.4,12.0,1,0
+STU-0022,Mumbai,AI/ML Enthusiast,3,91.7,62.7,0,19.9,20.0,1,0
+STU-0023,Bengaluru,Career Switcher,3,58.0,54.0,1,18.8,56.7,1,1
+STU-0024,Mumbai,Full Stack + ML,4,100.0,76.0,0,28.3,0.0,0,0
+STU-0025,Chennai,Analytics Track,6,77.8,75.2,0,15.9,16.7,1,0
+STU-0026,Ahmedabad,Data Analyst Track,3,100.0,78.3,0,22.7,0.0,0,0
+STU-0027,Kolkata,Career Switcher,2,55.0,70.0,1,13.6,50.0,1,1
+STU-0028,Ahmedabad,Full Stack + ML,3,80.0,78.7,0,13.9,26.7,1,0
+STU-0029,Jaipur,Data Analyst Track,5,59.2,63.5,2,14.1,40.0,1,1
+STU-0030,Kolkata,Career Switcher,6,68.7,57.6,2,15.0,38.3,1,1
+STU-0031,Hyderabad,AI/ML Enthusiast,5,83.4,69.0,1,16.4,27.0,1,0
+STU-0032,Mumbai,Full Stack + ML,4,82.0,70.3,0,18.4,10.0,0,0
+STU-0033,Mumbai,Analytics Track,3,71.0,70.2,1,23.8,36.7,1,0
+STU-0034,Delhi,Career Switcher,6,98.2,61.5,0,21.7,11.7,0,0
+STU-0035,Pune,Data Analyst Track,6,88.0,74.3,0,22.3,10.8,1,0
+STU-0036,Mumbai,Full Stack + ML,5,61.2,65.2,1,15.0,47.0,1,1
+STU-0037,Pune,Career Switcher,6,91.8,64.5,0,22.1,16.7,1,0
+STU-0038,Bengaluru,Career Switcher,5,87.4,64.0,0,20.0,21.0,1,0
+STU-0039,Kolkata,Data Analyst Track,6,52.0,59.9,2,13.0,55.0,1,1
+STU-0040,Kolkata,Full Stack + ML,6,76.7,52.0,0,26.0,27.5,1,0
+STU-0041,Delhi,Analytics Track,6,68.0,70.8,1,16.0,40.8,1,1
+STU-0042,Bengaluru,Data Analyst Track,3,73.7,40.3,0,18.4,43.3,1,1
+STU-0043,Ahmedabad,Analytics Track,4,86.3,67.8,0,25.3,23.8,1,0
+STU-0044,Chennai,Full Stack + ML,6,72.8,57.5,0,23.7,30.0,1,0
+STU-0045,Delhi,AI/ML Enthusiast,5,69.0,59.0,0,23.6,42.0,1,1
+STU-0046,Kolkata,Data Analyst Track,6,68.8,51.4,1,16.3,43.3,1,1
+STU-0047,Hyderabad,Analytics Track,4,82.0,77.8,1,21.4,21.3,1,0
+STU-0048,Pune,Analytics Track,3,94.3,72.7,0,34.1,3.3,0,0
+STU-0049,Pune,Career Switcher,4,82.3,60.3,0,24.2,22.5,1,0
+STU-0050,Kochi,Analytics Track,2,100.0,80.0,0,25.4,0.0,0,0
+STU-0051,Kolkata,Full Stack + ML,4,76.5,60.0,1,15.4,30.0,1,0
+STU-0052,Jaipur,Analytics Track,5,86.4,60.6,0,19.7,23.0,1,0
+STU-0053,Kolkata,Full Stack + ML,5,81.0,67.0,0,16.8,19.0,1,0
+STU-0054,Kolkata,Data Analyst Track,5,100.0,62.4,0,29.0,9.0,0,0
+STU-0055,Delhi,Data Analyst Track,4,59.8,61.0,1,13.6,50.0,1,1
+STU-0056,Pune,Full Stack + ML,3,69.7,67.0,1,17.8,28.3,1,1
+STU-0057,Pune,Data Analyst Track,3,73.7,57.0,1,22.4,41.7,1,1
+STU-0058,Kolkata,Data Analyst Track,3,93.7,59.7,0,26.0,3.3,0,0
+STU-0059,Bengaluru,Analytics Track,3,55.3,63.3,1,15.4,50.0,1,1
+STU-0060,Kochi,Career Switcher,2,100.0,57.5,0,19.9,5.0,0,0
+STU-0061,Kochi,AI/ML Enthusiast,2,62.0,70.5,1,20.6,42.5,1,1
+STU-0062,Kochi,Data Analyst Track,2,74.0,35.0,0,16.9,35.0,1,0
+STU-0063,Pune,Data Analyst Track,3,72.0,52.3,0,20.9,43.3,1,1
+STU-0064,Kochi,Analytics Track,4,95.3,63.3,0,20.8,12.5,0,0
+STU-0065,Bengaluru,Data Analyst Track,3,100.0,77.7,0,21.9,0.0,0,0
+STU-0066,Hyderabad,Full Stack + ML,3,94.7,70.0,0,16.1,8.3,0,0
+STU-0067,Kolkata,AI/ML Enthusiast,3,73.3,48.3,0,9.5,31.7,1,0
+STU-0068,Kochi,Full Stack + ML,5,81.6,46.0,0,17.7,39.0,1,0
+STU-0069,Hyderabad,Data Analyst Track,4,53.0,51.6,1,11.1,58.8,1,1
+STU-0070,Mumbai,Analytics Track,5,100.0,73.8,0,30.8,2.0,0,0
+STU-0071,Delhi,Analytics Track,2,90.0,71.0,0,18.7,0.0,0,0
+STU-0072,Ahmedabad,Data Analyst Track,3,96.3,66.3,0,13.5,20.0,1,0
+STU-0073,Kochi,Analytics Track,3,71.3,73.5,1,22.9,28.3,1,0
+STU-0074,Pune,Full Stack + ML,4,66.5,56.5,1,17.8,45.0,1,1
+STU-0075,Ahmedabad,Full Stack + ML,5,83.4,59.2,0,19.5,27.0,1,0
+STU-0076,Ahmedabad,Data Analyst Track,5,100.0,78.4,0,27.5,2.0,0,0
+STU-0077,Hyderabad,Data Analyst Track,2,100.0,71.0,0,33.1,0.0,0,0
+STU-0078,Kochi,Analytics Track,6,87.7,65.3,1,20.7,20.0,1,0
+STU-0079,Delhi,AI/ML Enthusiast,3,59.3,55.2,1,15.6,50.0,1,1
+STU-0080,Delhi,AI/ML Enthusiast,4,34.3,66.3,3,13.2,67.5,1,1
+STU-0081,Kochi,Career Switcher,6,67.7,62.5,1,20.1,32.5,1,1
+STU-0082,Jaipur,AI/ML Enthusiast,6,58.7,58.2,0,19.9,32.5,1,1
+STU-0083,Pune,Analytics Track,5,82.0,73.8,1,28.4,19.0,1,0
+STU-0084,Jaipur,Data Analyst Track,2,100.0,68.0,0,27.1,5.0,0,0
+STU-0085,Bengaluru,Analytics Track,4,58.8,51.3,2,14.5,46.3,1,1
+STU-0086,Kochi,Full Stack + ML,6,82.7,58.3,1,27.9,29.2,1,0
+STU-0087,Pune,Career Switcher,6,58.8,68.5,2,19.5,42.5,1,1
+STU-0088,Bengaluru,Analytics Track,6,91.8,68.3,0,22.0,17.5,1,0
+STU-0089,Chennai,Data Analyst Track,4,71.3,65.3,0,12.1,38.8,1,0
+STU-0090,Mumbai,Analytics Track,4,77.0,56.8,1,28.2,30.0,1,0
+STU-0091,Delhi,Full Stack + ML,2,34.0,50.5,1,11.1,75.0,1,1
+STU-0092,Chennai,Career Switcher,3,90.7,55.7,0,24.9,18.3,1,0
+STU-0093,Kochi,Full Stack + ML,3,72.3,60.3,1,15.6,35.0,1,0
+STU-0094,Mumbai,AI/ML Enthusiast,2,100.0,61.5,0,24.1,0.0,0,0
+STU-0095,Kochi,Data Analyst Track,2,64.5,40.5,0,11.2,55.0,1,1
+STU-0096,Kochi,AI/ML Enthusiast,4,64.8,62.8,1,17.3,37.5,1,1
+STU-0097,Delhi,Data Analyst Track,6,83.3,81.3,0,26.4,22.5,1,0
+STU-0098,Jaipur,Career Switcher,4,79.8,52.5,0,16.4,28.8,1,0
+STU-0099,Bengaluru,Full Stack + ML,5,59.6,65.8,2,14.7,43.0,1,1
+STU-0100,Chennai,Analytics Track,6,100.0,59.0,0,30.1,10.0,0,0
+STU-0101,Hyderabad,Data Analyst Track,3,79.3,53.7,0,28.1,25.0,1,0
+STU-0102,Kochi,Analytics Track,6,78.3,64.8,1,14.5,29.2,1,0
+STU-0103,Kolkata,Data Analyst Track,3,48.3,54.3,2,9.8,70.0,1,1
+STU-0104,Jaipur,Data Analyst Track,2,62.5,56.8,1,19.8,47.5,1,1
+STU-0105,Hyderabad,Career Switcher,3,78.3,54.7,0,14.7,28.3,1,0
+STU-0106,Ahmedabad,Data Analyst Track,5,75.2,64.2,0,18.0,27.0,1,0
+STU-0107,Delhi,Full Stack + ML,4,59.8,57.1,2,21.3,48.8,1,1
+STU-0108,Kolkata,Career Switcher,6,70.3,65.0,1,20.1,30.8,1,0
+STU-0109,Mumbai,Full Stack + ML,6,84.8,61.7,0,22.7,20.8,1,0
+STU-0110,Pune,AI/ML Enthusiast,2,72.0,45.5,0,28.7,47.5,1,1
+STU-0111,Hyderabad,Full Stack + ML,5,100.0,63.4,0,27.4,18.0,0,0
+STU-0112,Hyderabad,Analytics Track,5,74.6,52.8,0,17.1,29.0,1,0
+STU-0113,Mumbai,Full Stack + ML,4,79.5,58.5,1,26.8,33.8,1,0
+STU-0114,Delhi,Full Stack + ML,2,37.0,25.0,0,8.1,92.5,1,1
+STU-0115,Pune,Analytics Track,2,100.0,65.5,0,17.2,5.0,0,0
+STU-0116,Mumbai,Career Switcher,5,83.4,59.8,0,19.5,25.0,1,0
+STU-0117,Kolkata,Full Stack + ML,2,100.0,55.5,0,37.1,12.5,0,0
+STU-0118,Chennai,Career Switcher,6,50.5,54.7,1,11.9,56.7,1,1
+STU-0119,Kolkata,Career Switcher,2,90.0,66.0,0,19.3,12.5,0,0
+STU-0120,Chennai,Data Analyst Track,2,73.5,67.5,0,34.4,25.0,1,0
+STU-0121,Jaipur,Data Analyst Track,5,55.2,61.6,3,13.1,56.0,1,1
+STU-0122,Bengaluru,Analytics Track,6,70.2,60.0,1,17.9,32.5,1,0
+STU-0123,Mumbai,Data Analyst Track,3,60.0,54.7,0,13.0,46.7,1,1
+STU-0124,Bengaluru,Full Stack + ML,5,83.8,60.8,0,16.7,27.0,1,0
+STU-0125,Jaipur,Data Analyst Track,6,73.5,59.3,0,16.7,24.2,1,0
+STU-0126,Bengaluru,Data Analyst Track,6,82.0,68.0,1,22.6,20.8,1,0
+STU-0127,Kolkata,Career Switcher,4,84.0,63.0,0,25.8,20.0,1,0
+STU-0128,Mumbai,AI/ML Enthusiast,4,75.8,62.3,0,25.3,32.5,1,0
+STU-0129,Kolkata,Full Stack + ML,6,88.0,66.7,0,20.3,16.7,1,0
+STU-0130,Jaipur,Analytics Track,6,85.3,60.8,0,20.5,15.8,1,0
+STU-0131,Kochi,Full Stack + ML,2,42.5,50.5,1,12.8,65.0,1,1
+STU-0132,Jaipur,Data Analyst Track,5,78.0,56.0,0,23.5,23.0,1,0
+STU-0133,Hyderabad,Data Analyst Track,4,88.8,56.3,0,24.5,28.8,1,0
+STU-0134,Chennai,Career Switcher,2,57.0,57.5,1,11.0,55.0,1,1
+STU-0135,Ahmedabad,Data Analyst Track,4,100.0,59.5,0,37.4,5.0,0,0
+STU-0136,Pune,Data Analyst Track,6,90.2,74.3,0,26.2,12.5,1,0
+STU-0137,Kochi,Career Switcher,3,83.0,61.3,0,20.9,16.7,1,0
+STU-0138,Chennai,Data Analyst Track,6,86.2,71.5,1,22.7,15.8,1,0
+STU-0139,Kolkata,Data Analyst Track,6,74.3,56.7,1,17.8,28.3,1,0
+STU-0140,Kochi,Career Switcher,3,87.3,67.7,0,26.9,10.0,0,0
+STU-0141,Pune,Data Analyst Track,4,55.0,56.1,2,14.4,65.0,1,1
+STU-0142,Delhi,Career Switcher,5,78.0,64.3,1,24.9,26.0,1,0
+STU-0143,Hyderabad,Data Analyst Track,2,100.0,70.5,0,35.3,12.5,0,0
+STU-0144,Kolkata,AI/ML Enthusiast,3,74.3,69.3,1,25.2,31.7,1,0
+STU-0145,Chennai,Full Stack + ML,3,65.7,41.3,1,13.5,50.0,1,1
+STU-0146,Mumbai,Full Stack + ML,4,76.8,67.0,1,16.3,23.8,1,0
+STU-0147,Bengaluru,Full Stack + ML,2,95.0,47.5,0,31.6,12.5,0,0
+STU-0148,Delhi,Data Analyst Track,6,56.3,56.7,1,16.0,44.2,1,1
+STU-0149,Delhi,Data Analyst Track,5,76.6,59.2,1,14.2,36.0,1,0
+STU-0150,Pune,Data Analyst Track,2,87.5,66.5,0,17.3,22.5,0,0
+STU-0151,Ahmedabad,Data Analyst Track,4,82.3,51.5,0,21.1,37.5,1,0
+STU-0152,Delhi,AI/ML Enthusiast,6,55.5,58.9,3,17.7,54.2,1,1
+STU-0153,Jaipur,Data Analyst Track,2,100.0,90.0,0,27.0,0.0,0,0
+STU-0154,Bengaluru,Analytics Track,5,100.0,60.6,0,23.3,4.0,0,0
+STU-0155,Kolkata,Full Stack + ML,6,94.0,58.8,0,23.0,18.3,0,0
+STU-0156,Mumbai,Career Switcher,2,100.0,62.0,0,30.0,5.0,0,0
+STU-0157,Bengaluru,AI/ML Enthusiast,4,89.0,73.0,0,22.3,16.3,1,0
+STU-0158,Chennai,Data Analyst Track,5,100.0,69.8,0,24.4,5.0,0,0
+STU-0159,Pune,Career Switcher,4,76.8,75.0,0,20.3,30.0,1,0
+STU-0160,Kolkata,AI/ML Enthusiast,5,68.8,61.2,0,18.1,31.0,1,1
+STU-0161,Hyderabad,Analytics Track,5,100.0,78.8,0,27.2,2.0,0,0
+STU-0162,Kolkata,Analytics Track,2,73.5,47.0,0,24.0,37.5,1,0
+STU-0163,Pune,Career Switcher,6,82.0,54.7,0,24.6,20.0,1,0
+STU-0164,Hyderabad,Full Stack + ML,3,63.7,75.0,1,15.7,35.0,1,1
+STU-0165,Chennai,Career Switcher,3,92.0,66.0,0,27.4,10.0,0,0
+STU-0166,Chennai,AI/ML Enthusiast,6,66.2,72.2,1,17.4,41.7,1,1
+STU-0167,Jaipur,Full Stack + ML,2,100.0,65.5,0,28.6,12.5,0,0
+STU-0168,Pune,Full Stack + ML,2,100.0,61.0,0,18.1,5.0,0,0
+STU-0169,Ahmedabad,Data Analyst Track,5,75.6,55.0,0,20.2,25.0,1,0
+STU-0170,Bengaluru,Career Switcher,3,68.0,45.3,0,18.0,41.7,1,1
+STU-0171,Kolkata,AI/ML Enthusiast,3,91.3,67.7,0,28.1,15.0,0,0
+STU-0172,Pune,AI/ML Enthusiast,3,91.7,59.3,0,21.6,18.3,0,0
+STU-0173,Kolkata,Analytics Track,5,82.4,77.6,1,18.5,20.0,1,0
+STU-0174,Chennai,Career Switcher,2,72.5,66.0,0,21.6,32.5,1,0
+STU-0175,Kolkata,Full Stack + ML,6,82.7,69.8,0,20.1,17.5,1,0
+STU-0176,Jaipur,AI/ML Enthusiast,5,61.0,55.0,1,10.4,53.0,1,1
+STU-0177,Ahmedabad,Analytics Track,6,59.7,59.8,2,17.3,45.8,1,1
+STU-0178,Hyderabad,Career Switcher,4,84.5,67.5,0,32.7,20.0,1,0
+STU-0179,Jaipur,AI/ML Enthusiast,6,72.3,44.8,0,23.7,37.5,1,0
+STU-0180,Kolkata,Data Analyst Track,6,72.8,56.5,1,20.2,39.2,1,0
+STU-0181,Jaipur,Analytics Track,4,83.5,64.5,0,23.6,12.5,0,0
+STU-0182,Hyderabad,AI/ML Enthusiast,4,88.0,61.0,0,19.1,15.0,1,0
+STU-0183,Chennai,Data Analyst Track,4,69.5,60.0,1,22.2,38.8,1,1
+STU-0184,Kolkata,AI/ML Enthusiast,5,98.0,72.0,0,28.6,5.0,0,0
+STU-0185,Mumbai,Data Analyst Track,3,92.3,56.0,0,30.7,15.0,1,0
+STU-0186,Kolkata,Data Analyst Track,3,82.3,71.7,0,21.8,28.3,1,0
+STU-0187,Mumbai,Full Stack + ML,6,80.5,59.5,1,24.6,23.3,1,0
+STU-0188,Hyderabad,Analytics Track,3,57.0,52.3,1,11.8,50.0,1,1
+STU-0189,Kochi,Full Stack + ML,2,91.5,67.5,0,25.2,10.0,0,0
+STU-0190,Mumbai,Full Stack + ML,3,76.7,89.7,0,24.7,20.0,1,0
+STU-0191,Bengaluru,AI/ML Enthusiast,5,83.2,74.2,0,23.9,8.0,1,0
+STU-0192,Ahmedabad,Full Stack + ML,6,88.3,66.3,0,24.7,20.0,1,0
+STU-0193,Pune,Data Analyst Track,2,100.0,67.0,0,16.7,5.0,0,0
+STU-0194,Kochi,Data Analyst Track,4,55.5,59.5,1,18.1,46.3,1,1
+STU-0195,Pune,Analytics Track,3,100.0,55.7,0,23.6,6.7,0,0
+STU-0196,Mumbai,Full Stack + ML,3,100.0,79.3,0,27.5,0.0,0,0
+STU-0197,Mumbai,Full Stack + ML,2,60.5,60.0,1,15.3,47.5,1,1
+STU-0198,Kochi,Full Stack + ML,6,87.7,63.5,1,20.3,19.2,1,0
+STU-0199,Chennai,Career Switcher,4,66.3,67.5,1,22.2,37.5,1,1
+STU-0200,Kochi,Career Switcher,3,95.3,69.3,0,26.4,3.3,0,0
+STU-0201,Kochi,Data Analyst Track,2,53.0,58.0,1,14.8,42.5,1,1
+STU-0202,Jaipur,Data Analyst Track,4,62.5,63.3,2,15.8,37.5,1,1
+STU-0203,Kolkata,Full Stack + ML,2,56.5,71.8,1,15.2,42.5,1,1
+STU-0204,Kolkata,AI/ML Enthusiast,6,96.3,72.2,0,28.9,10.0,1,0
+STU-0205,Ahmedabad,Analytics Track,5,100.0,84.0,0,22.1,0.0,0,0
+STU-0206,Bengaluru,AI/ML Enthusiast,3,73.3,41.0,0,22.6,38.3,1,0
+STU-0207,Chennai,AI/ML Enthusiast,6,92.0,70.8,0,25.4,6.7,0,0
+STU-0208,Hyderabad,Data Analyst Track,6,81.7,64.2,1,19.9,22.5,1,0
+STU-0209,Pune,Full Stack + ML,3,92.0,51.0,0,32.7,23.3,1,0
+STU-0210,Chennai,Career Switcher,5,93.4,84.4,0,20.2,4.0,0,0
+STU-0211,Hyderabad,Career Switcher,4,68.3,57.0,0,16.1,40.0,1,1
+STU-0212,Chennai,AI/ML Enthusiast,4,87.3,65.0,0,20.0,23.8,1,0
+STU-0213,Delhi,Analytics Track,5,83.6,73.2,0,24.9,18.0,1,0
+STU-0214,Ahmedabad,AI/ML Enthusiast,2,100.0,80.0,0,32.5,0.0,0,0
+STU-0215,Kochi,Analytics Track,3,62.3,61.0,1,12.9,43.3,1,1
+STU-0216,Delhi,Data Analyst Track,3,100.0,52.0,0,27.0,15.0,0,0
+STU-0217,Delhi,AI/ML Enthusiast,3,77.0,55.0,0,11.6,43.3,1,1
+STU-0218,Kochi,Data Analyst Track,5,93.0,68.2,0,18.9,17.0,1,0
+STU-0219,Mumbai,Analytics Track,6,81.5,56.3,0,19.1,31.7,1,0
+STU-0220,Mumbai,Career Switcher,6,59.8,64.9,2,18.9,45.0,1,1
+STU-0221,Pune,Career Switcher,2,63.0,63.0,1,15.9,42.5,1,1
+STU-0222,Jaipur,AI/ML Enthusiast,2,100.0,63.0,0,34.2,15.0,0,0
+STU-0223,Mumbai,Data Analyst Track,3,71.3,65.2,1,11.9,46.7,1,1
+STU-0224,Hyderabad,AI/ML Enthusiast,2,100.0,51.0,0,26.4,17.5,0,0
+STU-0225,Pune,Career Switcher,6,94.7,59.7,0,23.6,10.0,0,0
+STU-0226,Kochi,Data Analyst Track,3,50.0,61.8,2,8.5,56.7,1,1
+STU-0227,Kochi,AI/ML Enthusiast,6,51.0,55.6,2,12.3,54.2,1,1
+STU-0228,Delhi,AI/ML Enthusiast,6,88.2,62.0,0,23.8,12.5,1,0
+STU-0229,Mumbai,Data Analyst Track,4,77.3,75.3,1,21.1,21.3,1,0
+STU-0230,Hyderabad,Data Analyst Track,2,100.0,47.5,0,19.4,10.0,0,0
+STU-0231,Kolkata,Analytics Track,5,66.6,52.6,0,20.8,47.0,1,1
+STU-0232,Jaipur,Full Stack + ML,6,88.3,55.7,0,25.1,15.0,0,0
+STU-0233,Hyderabad,Full Stack + ML,4,70.0,65.3,0,23.8,41.3,1,1
+STU-0234,Mumbai,Full Stack + ML,4,81.8,67.0,1,25.0,28.8,1,0
+STU-0235,Hyderabad,Full Stack + ML,5,70.4,68.5,1,18.8,30.0,1,0
+STU-0236,Kolkata,Full Stack + ML,3,100.0,75.3,0,19.4,10.0,0,0
+STU-0237,Chennai,Career Switcher,2,53.0,82.0,1,7.3,42.5,1,1
+STU-0238,Pune,Career Switcher,3,93.0,55.0,0,25.8,21.7,1,0
+STU-0239,Mumbai,Analytics Track,5,94.0,66.8,0,22.5,18.0,1,0
+STU-0240,Pune,Data Analyst Track,6,52.7,54.1,2,11.3,55.0,1,1
+STU-0241,Kochi,Career Switcher,4,71.0,65.0,0,14.7,27.5,1,0
+STU-0242,Chennai,Data Analyst Track,3,84.0,66.3,0,30.4,26.7,1,0
+STU-0243,Kochi,Career Switcher,2,100.0,63.5,0,35.0,5.0,0,0
+STU-0244,Pune,Full Stack + ML,3,59.3,49.0,0,8.9,51.7,1,1
+STU-0245,Hyderabad,Analytics Track,4,69.0,70.5,1,20.2,31.3,1,1
+STU-0246,Ahmedabad,AI/ML Enthusiast,5,70.6,68.8,0,21.9,36.0,1,0
+STU-0247,Hyderabad,Analytics Track,5,51.8,55.8,0,10.1,48.0,1,1
+STU-0248,Chennai,Full Stack + ML,3,100.0,74.0,0,28.8,13.3,0,0
+STU-0249,Mumbai,AI/ML Enthusiast,3,100.0,80.0,0,27.7,3.3,0,0
+STU-0250,Delhi,AI/ML Enthusiast,3,69.3,55.0,0,17.9,28.3,1,1
+STU-0251,Kochi,Full Stack + ML,4,69.5,36.3,0,13.5,55.0,1,1
+STU-0252,Bengaluru,AI/ML Enthusiast,5,80.0,54.6,0,22.2,38.0,1,0
+STU-0253,Ahmedabad,AI/ML Enthusiast,3,57.0,74.7,1,10.0,35.0,1,1
+STU-0254,Ahmedabad,Career Switcher,4,75.3,67.9,1,20.1,28.8,1,0
+STU-0255,Chennai,AI/ML Enthusiast,4,91.8,53.5,0,29.6,16.3,1,0
+STU-0256,Chennai,Career Switcher,4,84.5,49.0,0,26.9,21.3,1,0
+STU-0257,Mumbai,Analytics Track,5,51.6,59.6,2,8.8,56.0,1,1
+STU-0258,Ahmedabad,Career Switcher,3,80.7,69.0,0,19.0,16.7,1,0
+STU-0259,Bengaluru,Career Switcher,3,94.7,76.7,0,22.7,8.3,0,0
+STU-0260,Bengaluru,Full Stack + ML,4,66.3,74.5,1,16.1,41.3,1,1
+STU-0261,Jaipur,Data Analyst Track,2,70.5,63.5,0,18.6,42.5,1,1
+STU-0262,Ahmedabad,Full Stack + ML,3,79.7,44.0,0,17.2,25.0,1,0
+STU-0263,Jaipur,Full Stack + ML,3,50.7,60.2,1,14.2,45.0,1,1
+STU-0264,Bengaluru,Data Analyst Track,4,68.5,62.8,1,24.8,36.3,1,1
+STU-0265,Delhi,Career Switcher,6,85.5,69.0,1,21.6,18.3,1,0
+STU-0266,Pune,Analytics Track,3,77.0,59.3,0,19.0,21.7,1,0
+STU-0267,Pune,Career Switcher,5,61.2,59.2,1,14.3,41.0,1,1
+STU-0268,Kolkata,AI/ML Enthusiast,2,93.0,56.0,0,24.4,5.0,0,0
+STU-0269,Jaipur,Full Stack + ML,4,100.0,82.5,0,23.1,0.0,0,0
+STU-0270,Bengaluru,Analytics Track,4,90.8,72.8,0,19.6,11.3,1,0
+STU-0271,Pune,AI/ML Enthusiast,5,50.8,60.6,2,14.4,47.0,1,1
+STU-0272,Bengaluru,Data Analyst Track,3,82.7,68.3,0,18.4,20.0,0,0
+STU-0273,Chennai,Career Switcher,6,79.5,67.8,1,18.9,21.7,1,0
+STU-0274,Delhi,Full Stack + ML,5,100.0,63.2,0,30.5,9.0,0,0
+STU-0275,Kolkata,Full Stack + ML,3,58.0,69.7,1,15.1,35.0,1,1
+STU-0276,Delhi,Full Stack + ML,6,75.2,69.0,1,26.1,32.5,1,0
+STU-0277,Mumbai,AI/ML Enthusiast,6,47.5,66.8,3,8.4,56.7,1,1
+STU-0278,Pune,Analytics Track,6,88.7,56.3,0,29.2,18.3,1,0
+STU-0279,Mumbai,Full Stack + ML,6,87.3,70.0,0,27.8,18.3,1,0
+STU-0280,Mumbai,Career Switcher,6,58.2,66.5,2,17.0,48.3,1,1
+STU-0281,Kolkata,Career Switcher,6,82.2,62.8,0,20.9,16.7,1,0
+STU-0282,Chennai,Analytics Track,2,100.0,67.0,0,20.8,0.0,0,0
+STU-0283,Kolkata,AI/ML Enthusiast,3,100.0,59.7,0,29.9,11.7,0,0
+STU-0284,Kochi,Analytics Track,6,82.0,70.0,1,20.3,20.8,1,0
+STU-0285,Chennai,Full Stack + ML,4,73.8,41.0,0,23.6,46.3,1,1
+STU-0286,Chennai,AI/ML Enthusiast,3,100.0,53.7,0,22.6,6.7,0,0
+STU-0287,Mumbai,Analytics Track,4,80.5,57.8,1,30.6,30.0,1,0
+STU-0288,Chennai,Analytics Track,4,89.5,55.0,0,21.4,22.5,1,0
+STU-0289,Mumbai,AI/ML Enthusiast,6,68.3,65.8,2,15.6,35.0,1,1
+STU-0290,Hyderabad,AI/ML Enthusiast,5,84.6,68.6,1,25.9,19.0,1,0
+STU-0291,Chennai,Analytics Track,6,78.5,67.3,1,25.5,26.7,1,0
+STU-0292,Delhi,Analytics Track,4,78.5,78.8,1,30.8,21.3,1,0
+STU-0293,Mumbai,AI/ML Enthusiast,5,47.2,56.4,1,9.9,65.0,1,1
+STU-0294,Kolkata,Career Switcher,4,100.0,52.5,0,25.9,7.5,0,0
+STU-0295,Mumbai,Full Stack + ML,2,100.0,49.5,0,35.5,17.5,0,0
+STU-0296,Jaipur,Analytics Track,6,88.3,66.8,0,23.7,20.0,1,0
+STU-0297,Ahmedabad,Data Analyst Track,2,100.0,72.5,0,26.3,0.0,0,0
+STU-0298,Mumbai,Analytics Track,5,92.4,72.0,0,25.6,9.0,0,0
+STU-0299,Ahmedabad,Career Switcher,3,75.7,66.7,0,23.0,23.3,1,0
+STU-0300,Ahmedabad,Career Switcher,6,72.0,64.4,1,18.9,35.8,1,0
+STU-0301,Ahmedabad,AI/ML Enthusiast,6,94.2,60.5,0,26.1,14.2,1,0
+STU-0302,Chennai,Analytics Track,4,75.5,50.8,0,27.4,35.0,1,0
+STU-0303,Ahmedabad,Full Stack + ML,4,94.5,71.8,0,21.4,7.5,0,0
+STU-0304,Kolkata,Analytics Track,2,100.0,73.5,0,25.8,5.0,0,0
+STU-0305,Chennai,AI/ML Enthusiast,6,69.7,64.8,1,14.5,39.2,1,1
+STU-0306,Kochi,AI/ML Enthusiast,2,69.0,46.5,0,28.0,42.5,1,1
+STU-0307,Bengaluru,Career Switcher,3,96.3,67.7,0,22.7,0.0,0,0
+STU-0308,Jaipur,Data Analyst Track,2,100.0,90.0,0,21.1,7.5,0,0
+STU-0309,Chennai,Data Analyst Track,4,100.0,88.5,0,21.6,3.8,0,0
+STU-0310,Delhi,AI/ML Enthusiast,2,84.5,59.5,0,30.2,22.5,1,0
+STU-0311,Chennai,AI/ML Enthusiast,4,41.0,70.5,2,6.3,57.5,1,1
+STU-0312,Chennai,Data Analyst Track,5,69.4,68.6,0,12.9,41.0,1,1
+STU-0313,Kochi,Data Analyst Track,3,64.3,55.0,0,14.9,50.0,1,1
+STU-0314,Ahmedabad,Data Analyst Track,5,79.2,56.8,0,18.6,32.0,1,0
+STU-0315,Delhi,Analytics Track,3,69.7,38.0,0,20.3,46.7,1,1
+STU-0316,Delhi,Full Stack + ML,6,85.8,58.3,0,21.4,16.7,0,0
+STU-0317,Bengaluru,Full Stack + ML,2,68.0,61.5,0,17.0,32.5,1,1
+STU-0318,Mumbai,AI/ML Enthusiast,4,77.0,54.5,0,27.8,30.0,1,0
+STU-0319,Kolkata,Data Analyst Track,4,63.0,52.8,1,20.2,51.3,1,1
+STU-0320,Delhi,Full Stack + ML,5,73.8,62.2,1,23.2,32.0,1,0
+STU-0321,Delhi,Analytics Track,4,81.5,57.0,0,24.5,21.3,1,0
+STU-0322,Ahmedabad,Analytics Track,5,91.6,73.8,0,23.7,13.0,1,0
+STU-0323,Bengaluru,Analytics Track,2,49.5,44.0,0,17.8,55.0,1,1
+STU-0324,Jaipur,Career Switcher,5,73.6,55.8,1,20.2,37.0,1,0
+STU-0325,Hyderabad,Full Stack + ML,5,75.6,62.6,1,24.0,41.0,1,1
+STU-0326,Delhi,Analytics Track,6,83.2,69.8,0,23.5,16.7,1,0
+STU-0327,Delhi,Data Analyst Track,2,43.0,47.5,0,7.8,72.5,1,1
+STU-0328,Jaipur,Full Stack + ML,6,83.3,57.3,0,25.4,22.5,1,0
+STU-0329,Delhi,Full Stack + ML,5,81.6,51.8,0,18.1,33.0,1,0
+STU-0330,Mumbai,Analytics Track,6,67.8,60.1,2,18.8,37.5,1,1
+STU-0331,Kochi,Full Stack + ML,2,100.0,71.0,0,21.3,0.0,0,0
+STU-0332,Ahmedabad,AI/ML Enthusiast,2,100.0,85.5,0,21.8,0.0,0,0
+STU-0333,Chennai,AI/ML Enthusiast,6,71.8,58.0,1,18.5,36.7,1,0
+STU-0334,Kolkata,Full Stack + ML,3,87.0,56.7,0,23.9,13.3,0,0
+STU-0335,Chennai,Data Analyst Track,6,78.8,59.0,0,16.6,30.8,1,0
+STU-0336,Kochi,Data Analyst Track,4,76.5,58.0,0,15.3,28.8,1,0
+STU-0337,Kolkata,Career Switcher,4,83.3,77.5,0,18.6,18.8,1,0
+STU-0338,Delhi,AI/ML Enthusiast,2,48.5,50.5,0,12.9,52.5,1,1
+STU-0339,Kolkata,Data Analyst Track,5,80.6,65.6,0,20.3,28.0,1,0
+STU-0340,Mumbai,Analytics Track,6,77.7,67.2,1,24.0,25.0,1,0
+STU-0341,Bengaluru,Career Switcher,5,84.0,56.7,1,30.3,23.0,1,0
+STU-0342,Bengaluru,Data Analyst Track,4,73.5,67.3,0,17.0,28.8,1,0
+STU-0343,Ahmedabad,Full Stack + ML,5,75.6,69.1,1,23.5,23.0,1,0
+STU-0344,Mumbai,AI/ML Enthusiast,6,93.3,55.5,0,21.1,9.2,0,0
+STU-0345,Jaipur,Full Stack + ML,6,63.0,65.5,1,14.0,39.2,1,1
+STU-0346,Delhi,Data Analyst Track,3,100.0,63.7,0,24.4,11.7,0,0
+STU-0347,Chennai,AI/ML Enthusiast,6,91.7,52.8,0,25.5,17.5,1,0
+STU-0348,Hyderabad,Analytics Track,5,80.4,68.2,1,22.8,22.0,1,0
+STU-0349,Mumbai,Career Switcher,5,93.8,66.0,0,17.7,8.0,0,0
+STU-0350,Chennai,Career Switcher,2,79.5,47.5,0,17.9,37.5,1,0
+STU-0351,Kolkata,Analytics Track,3,53.3,61.7,1,13.3,45.0,1,1
+STU-0352,Jaipur,Data Analyst Track,3,70.0,75.0,1,21.9,33.3,1,0
+STU-0353,Kolkata,Data Analyst Track,5,90.0,52.2,0,23.0,15.0,0,0
+STU-0354,Pune,Analytics Track,3,77.7,38.3,0,16.1,40.0,1,1
+STU-0355,Ahmedabad,Data Analyst Track,3,75.3,69.7,1,21.5,25.0,1,0
+STU-0356,Kochi,Full Stack + ML,3,55.3,56.7,0,16.8,45.0,1,1
+STU-0357,Delhi,Data Analyst Track,5,54.2,59.8,1,16.4,51.0,1,1
+STU-0358,Hyderabad,Data Analyst Track,4,100.0,67.0,0,22.6,6.3,0,0
+STU-0359,Bengaluru,Data Analyst Track,3,46.3,42.0,0,10.8,55.0,1,1
+STU-0360,Kolkata,Full Stack + ML,4,97.0,56.8,0,32.0,16.3,1,0
+STU-0361,Hyderabad,AI/ML Enthusiast,5,78.6,72.6,0,18.2,28.0,1,0
+STU-0362,Chennai,AI/ML Enthusiast,4,83.0,55.0,0,12.8,36.3,1,0
+STU-0363,Hyderabad,AI/ML Enthusiast,2,81.5,58.0,0,16.4,22.5,1,0
+STU-0364,Bengaluru,AI/ML Enthusiast,6,60.3,71.8,2,14.5,45.8,1,1
+STU-0365,Delhi,Full Stack + ML,4,76.8,66.8,1,25.3,26.3,1,0
+STU-0366,Kolkata,Analytics Track,2,100.0,83.5,0,22.7,7.5,0,0
+STU-0367,Mumbai,Analytics Track,5,88.8,59.4,0,26.1,23.0,1,0
+STU-0368,Kochi,Data Analyst Track,3,94.7,67.3,0,25.9,13.3,1,0
+STU-0369,Hyderabad,Full Stack + ML,4,96.3,60.8,0,27.7,11.3,0,0
+STU-0370,Pune,Data Analyst Track,3,49.3,65.7,1,6.0,51.7,1,1
+STU-0371,Bengaluru,Career Switcher,6,75.5,45.3,0,20.6,44.2,1,1
+STU-0372,Bengaluru,Data Analyst Track,2,100.0,59.0,0,29.6,5.0,0,0
+STU-0373,Delhi,Career Switcher,5,91.2,68.0,0,18.3,18.0,1,0
+STU-0374,Ahmedabad,Career Switcher,5,95.0,63.8,0,23.1,19.0,1,0
+STU-0375,Kochi,Full Stack + ML,2,71.0,43.5,0,15.4,47.5,1,1
+STU-0376,Hyderabad,Data Analyst Track,3,46.3,70.2,2,19.5,66.7,1,1
+STU-0377,Ahmedabad,Data Analyst Track,3,57.0,60.5,1,10.9,50.0,1,1
+STU-0378,Chennai,Data Analyst Track,4,89.8,59.3,0,23.9,18.8,0,0
+STU-0379,Kolkata,Data Analyst Track,3,100.0,74.0,0,24.3,8.3,0,0
+STU-0380,Pune,Career Switcher,4,100.0,52.5,0,34.4,15.0,0,0
+STU-0381,Chennai,Data Analyst Track,3,100.0,79.0,0,31.8,5.0,0,0
+STU-0382,Bengaluru,Career Switcher,6,67.5,61.0,2,15.5,44.2,1,1
+STU-0383,Ahmedabad,Career Switcher,4,73.3,67.3,1,19.0,30.0,1,0
+STU-0384,Pune,Career Switcher,2,66.0,71.5,0,15.8,35.0,1,1
+STU-0385,Mumbai,Analytics Track,4,63.5,49.5,1,13.6,46.3,1,1
+STU-0386,Delhi,Career Switcher,6,75.8,55.2,0,17.6,30.0,1,0
+STU-0387,Kochi,Data Analyst Track,3,94.0,53.7,0,20.7,18.3,1,0
+STU-0388,Hyderabad,Data Analyst Track,3,44.3,54.8,1,10.8,66.7,1,1
+STU-0389,Jaipur,Data Analyst Track,2,80.5,51.0,0,17.3,40.0,1,1
+STU-0390,Mumbai,Career Switcher,6,59.5,60.9,2,14.6,48.3,1,1
+STU-0391,Kolkata,Career Switcher,2,64.5,70.5,1,16.8,50.0,1,1
+STU-0392,Pune,AI/ML Enthusiast,3,100.0,80.0,0,27.9,0.0,0,0
+STU-0393,Delhi,Data Analyst Track,5,65.0,48.8,0,19.3,50.0,1,1
+STU-0394,Jaipur,AI/ML Enthusiast,2,56.5,48.0,0,16.7,42.5,1,1
+STU-0395,Pune,Career Switcher,5,77.2,72.2,0,19.9,26.0,1,0
+STU-0396,Mumbai,Data Analyst Track,3,100.0,77.3,0,21.6,0.0,0,0
+STU-0397,Jaipur,Full Stack + ML,6,67.0,63.7,1,15.9,39.2,1,1
+STU-0398,Delhi,Data Analyst Track,5,92.8,54.0,0,25.3,10.0,0,0
+STU-0399,Chennai,Data Analyst Track,6,90.2,70.2,0,22.4,6.7,0,0
+STU-0400,Chennai,Full Stack + ML,2,100.0,55.0,0,14.7,12.5,0,0
+STU-0401,Hyderabad,Career Switcher,6,77.3,69.7,1,21.0,26.7,1,0
+STU-0402,Mumbai,Career Switcher,5,86.8,64.2,0,23.8,15.0,1,0
+STU-0403,Pune,Full Stack + ML,5,78.6,64.8,1,15.8,28.0,1,0
+STU-0404,Chennai,Data Analyst Track,4,66.0,53.5,1,16.4,43.8,1,1
+STU-0405,Kochi,AI/ML Enthusiast,5,77.2,67.6,1,16.2,28.0,1,0
+STU-0406,Bengaluru,Full Stack + ML,3,87.3,38.0,0,26.2,36.7,1,0
+STU-0407,Kolkata,AI/ML Enthusiast,5,54.0,63.6,2,13.6,50.0,1,1
+STU-0408,Kochi,Career Switcher,4,75.0,64.3,0,16.1,25.0,1,0
+STU-0409,Hyderabad,Career Switcher,2,47.0,67.0,1,9.7,52.5,1,1
+STU-0410,Kochi,Analytics Track,4,72.0,54.8,1,24.6,38.8,1,0
+STU-0411,Delhi,Career Switcher,2,78.5,44.0,0,13.7,47.5,1,1
+STU-0412,Bengaluru,Data Analyst Track,4,66.8,55.8,1,16.1,38.8,1,1
+STU-0413,Ahmedabad,AI/ML Enthusiast,5,66.6,80.5,2,16.1,34.0,1,1
+STU-0414,Kolkata,Career Switcher,3,47.0,65.8,1,12.1,51.7,1,1
+STU-0415,Kolkata,Career Switcher,3,80.0,76.7,0,22.2,18.3,1,0
+STU-0416,Bengaluru,Analytics Track,5,93.2,64.4,0,21.7,16.0,0,0
+STU-0417,Jaipur,Analytics Track,6,79.2,63.2,1,21.1,28.3,1,0
+STU-0418,Delhi,Data Analyst Track,4,89.0,73.8,0,24.2,12.5,1,0
+STU-0419,Bengaluru,AI/ML Enthusiast,5,60.6,53.1,1,13.8,45.0,1,1
+STU-0420,Chennai,Data Analyst Track,5,88.4,65.2,0,19.3,19.0,1,0
+STU-0421,Chennai,Career Switcher,5,94.2,50.2,0,21.1,18.0,0,0
+STU-0422,Ahmedabad,Career Switcher,3,59.0,60.2,1,15.2,48.3,1,1
+STU-0423,Chennai,Full Stack + ML,5,87.0,62.2,0,20.3,22.0,1,0
+STU-0424,Pune,Analytics Track,6,72.0,54.0,1,15.7,40.8,1,1
+STU-0425,Chennai,Data Analyst Track,5,65.8,62.8,1,13.1,34.0,1,1
+STU-0426,Kolkata,AI/ML Enthusiast,2,59.0,66.5,1,13.4,42.5,1,1
+STU-0427,Kolkata,Career Switcher,3,47.3,68.3,1,16.6,56.7,1,1
+STU-0428,Jaipur,Data Analyst Track,3,90.3,68.3,0,16.3,10.0,0,0
+STU-0429,Hyderabad,Full Stack + ML,3,96.3,70.7,0,23.7,8.3,0,0
+STU-0430,Delhi,AI/ML Enthusiast,6,78.3,51.8,0,21.7,33.3,1,0
+STU-0431,Chennai,Data Analyst Track,5,53.8,61.8,2,13.4,56.0,1,1
+STU-0432,Hyderabad,AI/ML Enthusiast,3,71.0,68.3,1,13.1,33.3,1,0
+STU-0433,Kochi,Data Analyst Track,6,97.8,59.5,0,23.3,15.0,1,0
+STU-0434,Chennai,Analytics Track,4,57.8,63.5,2,8.8,52.5,1,1
+STU-0435,Kolkata,Career Switcher,5,90.4,60.6,0,19.9,22.0,1,0
+STU-0436,Ahmedabad,Data Analyst Track,4,77.3,60.5,0,18.0,28.8,1,0
+STU-0437,Mumbai,Data Analyst Track,5,60.4,50.8,0,14.2,48.0,1,1
+STU-0438,Ahmedabad,Analytics Track,6,81.5,72.5,0,21.2,19.2,1,0
+STU-0439,Kolkata,Full Stack + ML,6,75.8,60.0,1,17.1,36.7,1,0
+STU-0440,Jaipur,AI/ML Enthusiast,5,94.2,63.8,0,26.3,9.0,0,0
+STU-0441,Chennai,AI/ML Enthusiast,3,72.7,72.3,1,23.3,31.7,1,0
+STU-0442,Kochi,Career Switcher,4,65.5,59.3,1,17.3,45.0,1,1
+STU-0443,Kolkata,Analytics Track,2,63.0,38.0,0,13.6,52.5,1,1
+STU-0444,Hyderabad,Data Analyst Track,6,74.2,63.5,1,18.7,35.0,1,0
+STU-0445,Kolkata,Career Switcher,6,68.3,72.8,2,16.1,37.5,1,1
+STU-0446,Chennai,AI/ML Enthusiast,5,38.0,58.5,3,13.5,70.0,1,1
+STU-0447,Chennai,AI/ML Enthusiast,5,74.0,60.2,0,17.7,31.0,1,0
+STU-0448,Mumbai,Data Analyst Track,4,71.5,62.3,1,17.9,28.8,1,0
+STU-0449,Kolkata,Full Stack + ML,4,72.5,60.3,1,23.6,26.3,1,0
+STU-0450,Jaipur,AI/ML Enthusiast,2,100.0,75.5,0,23.9,5.0,0,0
+STU-0451,Chennai,AI/ML Enthusiast,2,54.0,82.0,1,14.5,42.5,1,1
+STU-0452,Kolkata,Career Switcher,6,72.7,78.3,2,20.7,30.8,1,1
+STU-0453,Delhi,AI/ML Enthusiast,5,52.6,57.2,1,14.8,60.0,1,1
+STU-0454,Pune,Data Analyst Track,3,100.0,66.0,0,24.7,3.3,0,0
+STU-0455,Chennai,AI/ML Enthusiast,5,80.6,68.4,0,15.3,23.0,1,0
+STU-0456,Ahmedabad,Full Stack + ML,4,88.0,50.8,0,25.9,30.0,1,0
+STU-0457,Kolkata,Career Switcher,4,76.3,78.0,1,17.6,23.8,1,0
+STU-0458,Hyderabad,AI/ML Enthusiast,4,51.3,70.0,1,13.2,46.3,1,1
+STU-0459,Kochi,AI/ML Enthusiast,2,89.5,42.5,0,21.9,27.5,1,0
+STU-0460,Pune,Career Switcher,3,100.0,58.7,0,24.8,11.7,0,0
+STU-0461,Bengaluru,AI/ML Enthusiast,5,71.6,58.0,0,19.3,33.0,1,0
+STU-0462,Mumbai,Data Analyst Track,2,64.0,41.0,0,16.4,47.5,1,1
+STU-0463,Delhi,Analytics Track,4,80.8,63.3,1,16.9,30.0,1,0
+STU-0464,Pune,Data Analyst Track,6,89.8,63.7,0,22.9,15.8,1,0
+STU-0465,Jaipur,Career Switcher,5,100.0,71.2,0,33.8,0.0,0,0
+STU-0466,Chennai,AI/ML Enthusiast,6,73.5,63.8,1,16.9,40.0,1,1
+STU-0467,Kochi,Analytics Track,6,59.0,70.5,2,14.9,45.8,1,1
+STU-0468,Mumbai,Data Analyst Track,5,82.6,60.6,0,12.3,23.0,1,0
+STU-0469,Hyderabad,Full Stack + ML,2,100.0,58.0,0,18.8,12.5,0,0
+STU-0470,Hyderabad,Career Switcher,4,65.3,54.6,1,14.9,41.3,1,1
+STU-0471,Jaipur,Career Switcher,4,85.8,51.5,0,19.2,23.8,1,0
+STU-0472,Kochi,AI/ML Enthusiast,5,81.6,67.0,0,20.7,30.0,1,0
+STU-0473,Chennai,Analytics Track,6,73.3,58.8,1,15.3,31.7,1,0
+STU-0474,Mumbai,Full Stack + ML,2,82.0,49.5,0,11.7,37.5,1,0
+STU-0475,Pune,AI/ML Enthusiast,5,61.4,63.3,1,15.8,38.0,1,1
+STU-0476,Ahmedabad,Full Stack + ML,5,78.0,61.2,1,20.2,34.0,1,0
+STU-0477,Ahmedabad,Analytics Track,2,79.5,45.0,0,30.0,37.5,1,0
+STU-0478,Kochi,AI/ML Enthusiast,6,87.8,67.7,0,27.3,19.2,1,0
+STU-0479,Delhi,AI/ML Enthusiast,2,74.5,37.5,0,20.7,47.5,1,1
+STU-0480,Delhi,Data Analyst Track,5,79.4,56.0,1,23.8,30.0,1,0
+STU-0481,Mumbai,AI/ML Enthusiast,4,85.5,68.8,0,22.7,18.8,1,0
+STU-0482,Bengaluru,Career Switcher,5,83.6,56.4,1,24.9,24.0,1,0
+STU-0483,Kolkata,Career Switcher,5,100.0,61.8,0,38.5,12.0,0,0
+STU-0484,Chennai,Full Stack + ML,5,82.6,55.8,0,18.1,34.0,1,0
+STU-0485,Jaipur,Full Stack + ML,6,63.7,71.0,2,12.2,35.0,1,1
+STU-0486,Mumbai,Career Switcher,4,55.3,52.8,1,17.2,52.5,1,1
+STU-0487,Kochi,AI/ML Enthusiast,3,89.3,65.7,0,25.6,20.0,1,0
+STU-0488,Bengaluru,Analytics Track,5,95.2,70.8,0,25.7,13.0,1,0
+STU-0489,Pune,Full Stack + ML,5,100.0,82.8,0,20.9,6.0,0,0
+STU-0490,Chennai,AI/ML Enthusiast,5,62.0,50.0,0,19.8,57.0,1,1
+STU-0491,Hyderabad,Full Stack + ML,5,82.2,62.7,1,19.8,27.0,1,0
+STU-0492,Kolkata,Career Switcher,3,81.3,62.0,0,20.9,31.7,1,0
+STU-0493,Pune,AI/ML Enthusiast,4,91.5,63.5,0,25.8,15.0,1,0
+STU-0494,Ahmedabad,AI/ML Enthusiast,2,100.0,73.0,0,20.5,5.0,0,0
+STU-0495,Mumbai,Data Analyst Track,6,75.7,60.0,1,21.8,35.0,1,0
+STU-0496,Delhi,AI/ML Enthusiast,4,61.3,60.0,1,12.7,43.8,1,1
+STU-0497,Kolkata,Full Stack + ML,4,63.3,62.3,1,14.2,40.0,1,1
+STU-0498,Jaipur,Data Analyst Track,6,80.7,58.2,0,18.6,35.0,1,0
+STU-0499,Delhi,Data Analyst Track,2,70.0,64.5,0,14.0,35.0,1,0
+STU-0500,Hyderabad,Analytics Track,3,52.0,72.2,1,13.6,41.7,1,1

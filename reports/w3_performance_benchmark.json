@@ -1,0 +1,34 @@
+{
+  "benchmark": [
+    {
+      "rows": 2044,
+      "runtime_ms": 227.9,
+      "throughput_rows_per_sec": 8968,
+      "peak_memory_mb": 1.69
+    },
+    {
+      "rows": 10000,
+      "runtime_ms": 523.9,
+      "throughput_rows_per_sec": 19086,
+      "peak_memory_mb": 5.91
+    },
+    {
+      "rows": 50000,
+      "runtime_ms": 2198.4,
+      "throughput_rows_per_sec": 22744,
+      "peak_memory_mb": 28.66
+    },
+    {
+      "rows": 100000,
+      "runtime_ms": 3347.0,
+      "throughput_rows_per_sec": 29877,
+      "peak_memory_mb": 57.1
+    },
+    {
+      "rows": 250000,
+      "runtime_ms": 6826.5,
+      "throughput_rows_per_sec": 36621,
+      "peak_memory_mb": 142.43
+    }
+  ]
+}

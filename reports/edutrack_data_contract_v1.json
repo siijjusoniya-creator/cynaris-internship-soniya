@@ -1,0 +1,96 @@
+{
+  "contract_name": "edutrack_analytics_data_contract_v1",
+  "owner": "Soniya S (Data Analyst Intern)",
+  "date": "2026-12-26",
+  "summary": {
+    "total_checks": 14,
+    "passed": 14,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "dataset": "cleaned_dataset",
+      "expectation": "expect_table_row_count_to_equal_2044",
+      "status": "PASS",
+      "evidence": "rows=2044"
+    },
+    {
+      "dataset": "cleaned_dataset",
+      "expectation": "expect_column_values_to_be_unique(interaction_id)",
+      "status": "PASS",
+      "evidence": "unique=2044"
+    },
+    {
+      "dataset": "cleaned_dataset",
+      "expectation": "expect_column_values_to_not_be_null(student_id)",
+      "status": "PASS",
+      "evidence": "nulls=0"
+    },
+    {
+      "dataset": "cleaned_dataset",
+      "expectation": "expect_column_values_to_match_regex(student_id, ^STU-\\d{4}$)",
+      "status": "PASS",
+      "evidence": "regex=^STU-\\d{4}$"
+    },
+    {
+      "dataset": "cleaned_dataset",
+      "expectation": "expect_column_values_to_be_between(completion_pct, 0, 100)",
+      "status": "PASS",
+      "evidence": "min=5, max=100"
+    },
+    {
+      "dataset": "cleaned_dataset",
+      "expectation": "expect_column_values_to_be_between(quiz_score_imputed_median, 0, 100)",
+      "status": "PASS",
+      "evidence": "nulls=0"
+    },
+    {
+      "dataset": "cleaned_dataset",
+      "expectation": "expect_column_values_to_be_between(hours_spent_capped, 0, 51.09)",
+      "status": "PASS",
+      "evidence": "max=51.09"
+    },
+    {
+      "dataset": "cleaned_dataset",
+      "expectation": "expect_column_values_to_be_in_set(device)",
+      "status": "PASS",
+      "evidence": "values=['Desktop', 'Mobile', 'Tablet']"
+    },
+    {
+      "dataset": "cleaned_dataset",
+      "expectation": "expect_column_values_to_be_in_set(completed)",
+      "status": "PASS",
+      "evidence": "values=['No', 'Yes']"
+    },
+    {
+      "dataset": "cleaned_dataset",
+      "expectation": "expect_column_values_to_be_non_negative(duration_days)",
+      "status": "PASS",
+      "evidence": "min=1"
+    },
+    {
+      "dataset": "enrollments_cleaned",
+      "expectation": "expect_table_row_count_to_equal_497",
+      "status": "PASS",
+      "evidence": "rows=497"
+    },
+    {
+      "dataset": "enrollments_cleaned",
+      "expectation": "expect_compound_columns_to_be_unique(student_id, course)",
+      "status": "PASS",
+      "evidence": "dups=0"
+    },
+    {
+      "dataset": "enrollments_cleaned",
+      "expectation": "expect_column_values_to_not_be_null(employment_outcome)",
+      "status": "PASS",
+      "evidence": "nulls=0"
+    },
+    {
+      "dataset": "enrollments_cleaned",
+      "expectation": "expect_column_values_to_be_in_set(mode)",
+      "status": "PASS",
+      "evidence": "values=['Hybrid', 'Offline', 'Online']"
+    }
+  ]
+}

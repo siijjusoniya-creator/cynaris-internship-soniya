@@ -1,0 +1,136 @@
+{
+  "pipeline_run_utc": "2026-12-30 07:10 UTC",
+  "warehouse_db": "edutrack_warehouse.db",
+  "records": {
+    "dim_students": 500,
+    "fact_interactions": 2044,
+    "ref_enrollments_cohort": 497,
+    "enrollments_dups_removed": 3
+  },
+  "quality_checks": {
+    "total": 14,
+    "passed": 14,
+    "failed": 0,
+    "details": [
+      {
+        "table": "students",
+        "check": "pk_unique_500",
+        "status": "PASS",
+        "evidence": "rows=500"
+      },
+      {
+        "table": "students",
+        "check": "student_id_regex",
+        "status": "PASS",
+        "evidence": "^STU-\\d{4}$"
+      },
+      {
+        "table": "students",
+        "check": "no_nulls",
+        "status": "PASS",
+        "evidence": "nulls=0"
+      },
+      {
+        "table": "interactions",
+        "check": "pk_unique_2044",
+        "status": "PASS",
+        "evidence": "rows=2044"
+      },
+      {
+        "table": "interactions",
+        "check": "fk_integrity_100pct",
+        "status": "PASS",
+        "evidence": "matched=500/500"
+      },
+      {
+        "table": "interactions",
+        "check": "completion_pct_range",
+        "status": "PASS",
+        "evidence": "[5, 100]"
+      },
+      {
+        "table": "interactions",
+        "check": "duration_non_negative",
+        "status": "PASS",
+        "evidence": "min=1"
+      },
+      {
+        "table": "interactions",
+        "check": "quiz_imputed_no_nulls",
+        "status": "PASS",
+        "evidence": "nulls=0"
+      },
+      {
+        "table": "interactions",
+        "check": "rating_imputed_no_nulls",
+        "status": "PASS",
+        "evidence": "nulls=0"
+      },
+      {
+        "table": "interactions",
+        "check": "hours_capped_within_iqr",
+        "status": "PASS",
+        "evidence": "max=51.09"
+      },
+      {
+        "table": "interactions",
+        "check": "valid_device_enum",
+        "status": "PASS",
+        "evidence": "vals=['Desktop', 'Mobile', 'Tablet']"
+      },
+      {
+        "table": "interactions",
+        "check": "at_risk_flag_binary",
+        "status": "PASS",
+        "evidence": "flagged=672"
+      },
+      {
+        "table": "enrollments",
+        "check": "dedup_compound_key",
+        "status": "PASS",
+        "evidence": "rows=497, dups=0"
+      },
+      {
+        "table": "enrollments",
+        "check": "outcome_no_nulls",
+        "status": "PASS",
+        "evidence": "nulls=0"
+      }
+    ]
+  },
+  "baseline_kpis": {
+    "completion_rate_pct": 57.4,
+    "avg_completion_pct": 78.0,
+    "avg_quiz_score_obs": 62.9,
+    "avg_hours_raw": 20.44,
+    "avg_hours_capped": 20.36,
+    "avg_rating_obs": 4.07,
+    "quiz_missing_pct": 11.45,
+    "rating_missing_pct": 21.62,
+    "hours_outliers_cnt": 35,
+    "iqr_upper_bound_hours": 51.09
+  },
+  "at_risk_flag_v0_baseline": {
+    "rule": "score >= 40 (no leakage: excludes completed/certificate_earned/rating)",
+    "flagged_interactions": 672,
+    "flagged_interactions_pct": 32.9,
+    "flagged_students": 162,
+    "flagged_students_pct": 32.4,
+    "tier_counts": {
+      "Low Risk": 1365,
+      "High Risk": 496,
+      "Medium Risk": 183
+    },
+    "proxy_validation_vs_incomplete": {
+      "note": "Baseline benchmark against completed=='No'; Week 4 validates against manual educator labels.",
+      "tp": 664,
+      "tn": 1165,
+      "fp": 8,
+      "fn": 207,
+      "accuracy_pct": 89.5,
+      "precision_pct": 98.8,
+      "recall_pct": 76.2,
+      "f1_pct": 86.1
+    }
+  }
+}
